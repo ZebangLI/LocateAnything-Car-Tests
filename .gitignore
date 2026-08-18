@@ -1,0 +1,13 @@
+.venv/
+external/
+models/
+results/
+__pycache__/
+*.pyc
+*.log
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+web_results_*.jsonl
