@@ -3,6 +3,7 @@ external/
 models/
 results/
 __pycache__/
+web_annotated_*/
 *.pyc
 *.log
 *.safetensors
